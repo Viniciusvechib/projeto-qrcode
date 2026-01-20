@@ -1,0 +1,50 @@
+body{
+    background-color: #56070c;
+}
+.foto{
+    width: 200px;
+  height: 200px;
+  background-color: #56070c;
+  margin: auto;
+  margin-top: -70px;
+  padding: 20px;
+  border-radius: 10px;
+  padding-top: 60px;
+  padding-bottom: 0px;
+    position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.conteudo{
+    background-color: white;
+    padding: 50px;
+    width: 170px;
+    height: 400px;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 100px;
+    position: relative;
+    padding-top: 50px;
+}
+h1{
+    margin-top: 70px;
+}
+h2{
+    font-size: 16px;
+  font-family: Arial, sans-serif;
+}
+a{
+    transition-duration: 200ms;
+    color: #56070c;
+    padding: 12px 24px;
+    display: block;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    border: 2px solid #56070c;
+}
+a:hover{
+     color: #56070c;
+    transform: scale(1,1.2);
+}
